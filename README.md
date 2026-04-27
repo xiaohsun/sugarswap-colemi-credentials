@@ -52,6 +52,10 @@ Flow:
 See [docs/architecture.md](docs/architecture.md) for the detailed data flow and
 trust boundary.
 
+## Screenshot
+
+<img src="docs/images/sugarswap-issuer-success.png" width="320" alt="SugarSwap issuer showing a Sepolia credential mint result">
+
 ## What's In This Repository
 
 - [contracts/](contracts/) contains the Solidity credential contract and live
@@ -89,4 +93,3 @@ independent mobile applications through user-owned on-chain credentials.
 ## License
 
 MIT
-
